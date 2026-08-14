@@ -1,0 +1,12 @@
+feature,importance
+yr,0.35115772
+temp,0.18548132
+season,0.17784388
+atemp,0.10479008
+weathersit,0.058069047
+hum,0.02915085
+mnth,0.023375385
+weekday,0.019299073
+windspeed,0.018416917
+workingday,0.0164559
+holiday,0.015959825
