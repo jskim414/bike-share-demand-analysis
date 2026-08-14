@@ -9,7 +9,6 @@ UCI Bike Sharing Dataset(`day.csv`, 2011~2012년 일별 자전거 대여 기록 
 설계·실행·검증했는지**를 함께 보여주기 위해 정리했다.
 
 > 실제 작업 과정: [`docs/CLAUDE_CODE_WORKFLOW.md`](./docs/CLAUDE_CODE_WORKFLOW.md) ·
-> 원본 작업 타임라인: [`docs/worklog_2026-08-14.md`](./docs/worklog_2026-08-14.md) ·
 > 상세 분석 리포트: [`REPORT.md`](./REPORT.md)
 
 ## 핵심 결과
@@ -82,8 +81,7 @@ portfolio/
 │   ├── eda/                         # EDA 시각화 (png)
 │   └── model/                       # 모델 성능지표/계수/변수중요도(csv), 튜닝 파라미터(json), 차트(png)
 └── docs/
-    ├── CLAUDE_CODE_WORKFLOW.md      # Claude Code 활용 과정 상세 정리
-    └── worklog_2026-08-14.md        # 원본 작업 타임라인 (가공 없이 보존)
+    └── CLAUDE_CODE_WORKFLOW.md      # Claude Code 활용 과정 상세 정리
 ```
 
 ## 재현 방법
